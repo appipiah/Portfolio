@@ -426,6 +426,15 @@ const PLAYGROUND_HASH = "#playground"
 
 const playgroundPieces = [
   {
+    id: "linea",
+    href: "https://linea-bras.vercel.app/",
+    thumbnail: "/assets/playground-linea-thumb.jpg",
+    alt: "The opening of the LÍNEA site, reading Bodies don't come in standard sizes, neither should bras., beside a black bra.",
+    title: "LÍNEA: bras made to your measurements.",
+    note: "I've always wondered why getting a bra made to fit isn't as common as getting a dress made. So I designed and built a site for a fictional brand that does it.",
+    cta: "View",
+  },
+  {
     id: "ercas-tickets",
     href: "/playground/ercas-tickets/index.html",
     thumbnail: "/assets/playground-ercas-thumb.jpg",
